@@ -1,4 +1,5 @@
 import { cn } from './utils/cn';
+import Test from './assets/menu-Icon.svg?react';
 
 function App() {
   const name = 'a';
@@ -10,7 +11,7 @@ function App() {
           name === 'a' && 'text-blue-500',
         )}
       >
-        template
+        <Test />
       </p>
     </>
   );
